@@ -18,7 +18,7 @@ His main features for now are :
 - **Preset feature, store custom created feature in the .blend file, to quickly apply a specific configuration**
 - **quick view of preset content, allow the user to quickly see what categories and panel are going to be hide, showed or pinned applying this preset**
 
-See [Roadmap](https://github.com/samytichadou/CatHide-Addon-for-Blender/wiki/Roadmap)for upcoming features
+See [Roadmap](https://github.com/samytichadou/CatHide-Addon-for-Blender/wiki/Roadmap) for upcoming features
 
 Video Demonstrations : 
 
