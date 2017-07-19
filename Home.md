@@ -1,12 +1,12 @@
 **CatHide-Addon-for-Blender**
 
-This Addon aims to simplify UI hiding in the 3D viewport toolshelf.
+This Addon aims to simplify UI hiding in the 3D viewport Toolshelf.
 
 In Blender, when you install several addons, the Toolshelf (t-menu) of the 3D view is quickly flowded with different categories and panels, and becomes unreadable and unintuitive.
 This addon gives a simple solution to choose what panels/categories to display.
 
 For now in Blender, this is quite uneasy to do, what this addon do is to register unregister the selected panels.
-It's really a dirty practive, but for now, it seems to be the only one working.
+It's really a dirty practice, but for now, it seems to be the only one working.
 
 His main features for now are : 
 
@@ -18,3 +18,4 @@ His main features for now are :
 - **Preset feature, store custom created feature in the .blend file, to quickly apply a specific configuration**
 - **quick view of preset content, allow the user to quickly see what categories and panel are going to be hide, showed or pinned applying this preset**
 
+See Roadmap for upcoming features
