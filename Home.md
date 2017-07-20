@@ -27,3 +27,5 @@ Video Demonstrations :
 [Basic use of Category Hiding](https://www.youtube.com/watch?time_continue=1&v=bhAWhrdG0Rw)
 
 [Preset Feature v1.1](https://www.youtube.com/watch?v=fJ-j-2kGqxA)
+
+[v1.3 new version features](https://www.youtube.com/watch?v=oot-A3Bpkd8&feature=youtu.be)
