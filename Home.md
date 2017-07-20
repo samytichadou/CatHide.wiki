@@ -11,12 +11,14 @@ It's really a dirty practice, but for now, it seems to be the only one working.
 His main features for now are : 
 
 - **Category Toolshelf Hiding (thumbnails) by simply checking unchecking their specific checkboxes**
+- **Category Toolshelf reordering(thumbnails) by moving the panels in the ui list, and applying, you can give a specific order to the thumbnails. A known issue is the uilist won't always reflect this order. I'm not sure about a fix for this problem, it depends on the registration order which can change in blender**
 - **Specific Panel Toolshelf Hiding, to get rid off one particular Panel in the Toolshelf, by checking unchecking checkboxes**
 - **Panel Details shown, when a panel is selected, it displayed the context of this panel, and its origin (module)**
-- **Reset operators to re-display all Categories, or all Panels**
-- **Pinned in hidden state for Category and Panel, it prevents them to be reset by operators**
+- **Reset operators to re-display all Categories and Panels**
+- **Pinned in hidden or unhidden state for Category, it prevents them to be reset by operators like applying a preset or reseting. It also gives priority to category : if a panel is in a pinned category, it will heritate its state from it**
 - **Preset feature, store custom created feature in the .blend file, to quickly apply a specific configuration**
-- **quick view of preset content, allow the user to quickly see what categories and panel are going to be hide, showed or pinned applying this preset**
+- **Quick view of preset content, allow the user to quickly see what categories and panel are going to be hide, showed and in what order (categories only) by applying this preset**
+- **Copy presets to other scenes : it allows to quickly copy selected or all preset from one scene to another**
 
 See [Roadmap](https://github.com/samytichadou/CatHide-Addon-for-Blender/wiki/Roadmap) for upcoming features
 
