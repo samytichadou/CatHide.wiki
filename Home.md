@@ -20,6 +20,7 @@ His main features for now are :
 - **Preset feature, store custom created feature in the .blend file, to quickly apply a specific configuration**
 - **Quick view of preset content, allow the user to quickly see what categories and panel are going to be hide, showed and in what order (categories only) by applying this preset**
 - **Copy presets to other scenes : it allows to quickly copy selected or all preset from one scene to another**
+- **Startup Presets : it allows to add a preset as startup for a blend file, meaning every time the blend file is opened, the preset is applied**
 
 See [Roadmap](https://github.com/samytichadou/CatHide-Addon-for-Blender/wiki/Roadmap) for upcoming features
 
